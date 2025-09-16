@@ -1,0 +1,39 @@
+.change-address-container {
+    padding: 20px;
+}
+
+.address-input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+.button-container {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.cancel-btn,
+.save-btn {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+}
+
+.cancel-btn {
+    background: gray;
+}
+
+.save-btn {
+    background: gray;
+}
+
+.cancel-btn:hover,
+.save-btn:hover {
+    opacity: 0.8;
+}

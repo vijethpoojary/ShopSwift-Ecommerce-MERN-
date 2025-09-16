@@ -1,0 +1,52 @@
+.container {
+    max-width: 600px;
+    margin: auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    text-align: center;
+  }
+  
+  h1 {
+    font-size: 24px;
+    color: #333;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  .delete-box {
+    border: 2px solid #e40046;
+    border-radius: 8px;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+  }
+  
+  .delete-box h3 {
+    font-size: 20px;
+    color: #444;
+    margin-bottom: 20px;
+  }
+  
+  .delete-button {
+    width: 100%;
+    padding: 12px;
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    background-color: #e40046;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s ease;
+  }
+  
+  .delete-button:hover {
+    background-color: #b30036;
+  }
+  
+  .delete-button:disabled {
+    background-color: #999;
+    cursor: not-allowed;
+  }
+  

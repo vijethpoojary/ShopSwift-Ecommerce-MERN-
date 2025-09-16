@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>⚠ Device Overheat Alert</title>
+  <style>
+    body {
+      background-color: #000;
+      color: #f00;
+      font-family: 'Courier New', Courier, monospace;
+      padding: 30px;
+      animation: flickerBG 3s infinite;
+    }
+
+    @keyframes flickerBG {
+      0%, 100% { background-color: #000; }
+      50% { background-color: #110000; }
+    }
+
+    .alert-box {
+      border: 2px solid red;
+      padding: 20px;
+      margin-bottom: 30px;
+      background-color: #111;
+      box-shadow: 0 0 10px red;
+    }
+
+    h1.blink.glitch {
+      animation: blink-animation 1s steps(2, start) infinite, glitch 0.3s infinite;
+      text-align: center;
+      font-size: 2.2rem;
+      position: relative;
+    }
+
+    h2 {
+      color: #ff3333;
+      margin-top: 20px;
+    }
+
+    .section {
+      margin-top: 30px;
+    }
+
+    .log-entry {
+      background-color: #200;
+      padding: 10px;
+      margin-top: 10px;
+      border-left: 4px solid red;
+    }
+
+    @keyframes blink-animation {
+      50% {
+        opacity: 0;
+      }
+    }
+
+    .warning {
+      background-color: #300;
+      padding: 10px;
+      border: 1px solid red;
+      font-weight: bold;
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    .stat-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+
+    .stat-table th, .stat-table td {
+      border: 1px solid #f00;
+      padding: 8px;
+      text-align: left;
+    }
+
+    .stat-table th {
+      background-color: #111;
+    }
+
+    .final-message.glitch {
+      margin-top: 50px;
+      padding: 30px;
+      background-color: #100;
+      text-align: center;
+      font-size: 1.3rem;
+      color: #ff4444;
+      border: 2px dashed red;
+      box-shadow: 0 0 20px red;
+      animation: glitch 0.3s infinite;
+    }
+
+    #timer {
+      font-size: 1.5rem;
+      color: #ff5555;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    @keyframes glitch {
+      0% {
+        transform: translate(0);
+      }
+      20% {
+        transform: translate(-2px, 1px);
+      }
+      40% {
+        transform: translate(3px, -2px);
+      }
+      60% {
+        transform: translate(-1px, 1px);
+      }
+      80% {
+        transform: translate(2px, 0);
+      }
+      100% {
+        transform: translate(0);
+      }
+    }
+  </style>
+</head>
+<body onload="triggerPrank()">
+
+  <!-- Sound effect -->
+  <audio id="beepSound" autoplay loop>
+    <source src="https://www.soundjay.com/button/beep-07.wav" type="audio/wav">
+    Your browser does not support the audio element.
+  </audio>
+
+  <h1 class="blink glitch">⚠ SYSTEM OVERHEAT ALERT ⚠</h1>
+
+  <div class="alert-box">
+    <h2>🔥 Critical Warning: Device Temperature Exceeded Safe Levels</h2>
+    <p><strong>Alert Code:</strong> SYS-OVERHEAT-771</p>
+    <p><strong>Reported At:</strong> <span id="timestamp"></span></p>
+    <p><strong>Details:</strong> Prolonged simultaneous usage of PC and Laptop has led to abnormal system temperatures.</p>
+    <p><strong>Recommended Action:</strong> Disconnect and shut down all devices immediately.</p>
+  </div>
+
+  <div class="section">
+    <h2>🧠 System Usage Summary</h2>
+    <table class="stat-table">
+      <tr><th>Device</th><th>Usage Time</th><th>Status</th></tr>
+      <tr><td>PC</td><td>6 hrs 48 mins</td><td>⚠ Heating</td></tr>
+      <tr><td>Laptop</td><td>8 hrs 32 mins</td><td>🔥 Critical Heat</td></tr>
+    </table>
+    <table class="stat-table">
+      <tr><th>Component</th><th>Temperature</th><th>Risk</th></tr>
+      <tr><td>CPU</td><td>89°C</td><td>⚠ High</td></tr>
+      <tr><td>GPU</td><td>92°C</td><td>🔥 Extreme</td></tr>
+      <tr><td>Battery</td><td>55°C</td><td>⚠ Unstable</td></tr>
+    </table>
+  </div>
+
+  <div class="section">
+    <h2>📜 Activity Log</h2>
+    <div class="log-entry">[07:31 PM] Multiple browser tabs opened continuously (30+)</div>
+    <div class="log-entry">[07:44 PM] VS Code running for 3+ hrs with heavy extensions</div>
+    <div class="log-entry">[08:01 PM] YouTube running in background @1080p</div>
+    <div class="log-entry">[08:16 PM] CPU usage spiked to 98% during deployment</div>
+    <div class="log-entry">[08:33 PM] Device cooling fan hit 7200 RPM</div>
+  </div>
+
+  <div class="section">
+    <h2>🛠️ System Recommendations</h2>
+    <ul>
+      <li>Shut down both devices and allow 1+ hour cooling period.</li>
+      <li>Place laptop on a flat surface, avoid using on bed or pillow.</li>
+      <li>Reduce multitasking; close unnecessary tabs/applications.</li>
+      <li>Consider external cooling pads for laptops.</li>
+      <li>Drink water. You overheated yourself too. 😂</li>
+    </ul>
+  </div>
+
+  <div class="warning">
+    ⚠ SYSTEM DAMAGE PROBABILITY: 67% <br>
+    Immediate action is advised to prevent permanent hardware failure.
+  </div>
+
+  <div class="final-message glitch">
+    <strong>Sorry Vijeth Poojary, we can’t start the system for 2 hours.</strong><br>
+    Please wait while we automatically cool down the system.<br>
+    <div id="timer">Time remaining: 1:25</div>
+  </div>
+
+  <script>
+    function triggerPrank() {
+      alert("⚠ System Alert: Your device is overheating due to excessive usage. Please shut it down immediately!");
+      document.getElementById("timestamp").innerText = new Date().toLocaleString();
+      startCountdown(85);
+    }
+
+    function startCountdown(seconds) {
+      const timerDisplay = document.getElementById("timer");
+      const interval = setInterval(() => {
+        const min = Math.floor(seconds / 60);
+        const sec = seconds % 60;
+        timerDisplay.textContent = `Time remaining: ${min}:${sec < 10 ? '0' : ''}${sec}`;
+        if (--seconds < 0) {
+          clearInterval(interval);
+          timerDisplay.textContent = "⛔ System will auto-start after cooldown.";
+        }
+      }, 1000);
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,92 @@
+/* Scoped styling for CartConfirmation */
+.cart-confirmation .confirmation-container {
+    padding: 10px;
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    margin-top: 70px;
+    margin-bottom: 170px;
+  }
+  
+  /* Header for Back Button and Item Added to Cart */
+  .cart-confirmation .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+  
+  .cart-confirmation .header .back-button {
+    padding: 10px 20px;
+    color: black;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-bottom: 0;
+  }
+  
+  .cart-confirmation .header h2 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 600;
+    margin-right: 300px;
+  }
+  
+  /* Product Details Section */
+  .cart-confirmation .product-details {
+    display: flex;
+    gap: 30px;
+    margin-top: 10px;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .cart-confirmation .product-details img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+    background: #f5f5f5;
+    border-radius: 8px;
+  }
+  
+  .cart-confirmation .product-details div {
+    text-align: left;
+  }
+  
+  /* Button Styles */
+  .cart-confirmation button {
+    margin-top: 10px;
+    padding: 10px 20px;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
+  .cart-confirmation button:hover {
+    color: #e63946;
+  }
+  
+  /* Optional: Back Button styling */
+  .cart-confirmation .back-button {
+    padding: 10px 20px;
+    color: black;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-bottom: 10px;
+  }
+  
+  .cart-confirmation .back-button:hover {
+    color: #e63946;
+  }
+  
+  .confirmation-container button {
+    margin-top: 5px;
+    font-size: 28px;
+    font-weight: 100;
+  }
+  

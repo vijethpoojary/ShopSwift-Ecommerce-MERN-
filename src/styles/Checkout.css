@@ -1,0 +1,266 @@
+.checkout-wrapper {
+  background-color: #f1f1f1;
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+.checkout-box {
+  background: white;
+  max-width: 1000px;
+  margin: auto;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.checkout-header {
+  display: flex;
+  align-items: center;
+  padding: 15px;
+  background-color: #fff;
+  border-bottom: 1px solid #ddd;
+}
+
+/* .back-button {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  margin-right: 10px;
+} */
+.back-button {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  margin-right: 10px;
+  color: black;
+  padding: 0;
+}
+
+.back-button:hover {
+  background: none;
+  box-shadow: none;
+}
+
+
+ 
+
+.checkout-steps {
+  display: flex;
+  align-items: center;
+  font-weight: bold;
+}
+
+.checkout-steps span {
+  margin: 0 5px;
+  font-size: 18px;
+}
+
+.checkout-steps .active {
+  color: red;
+}
+
+.checkout-content {
+  display: flex;
+  padding: 20px;
+  gap: 20px;
+  min-height: 400px; /* lock the whole left+right area height */
+}
+
+
+
+.checkout-left {
+  flex: 2;
+  min-height: 400px;
+  transition: min-height 0.3s ease;
+}
+
+
+
+.checkout-right {
+  flex: 1;
+  border-left: 1px solid #ddd;
+  padding-left: 20px;
+}
+
+.order-summary {
+  background: #fafafa;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.checkout-product {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 10px;
+}
+
+.checkout-product img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+}
+
+.checkout-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  border-top: 1px solid #ddd;
+  background: white;
+}
+
+.checkout-footer button {
+  padding: 10px 30px;
+  background-color: #ec1c24;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  width: 800px;
+}
+
+.checkout-footer h3 {
+  margin: 0;
+}
+
+.product-price h3 {
+  font-size: 28px;
+  font-weight: bold;
+  color: black;
+  letter-spacing: 1px; /* Looks more premium */
+  margin: 0;
+}
+
+.address-container {
+  max-height: 400px; /* Or whatever fits nicely */
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding-right: 10px; /* So that content doesn't hide behind invisible scrollbar */
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.address-container::-webkit-scrollbar {
+  width: 0px;
+  background: transparent; /* Make scrollbar track transparent */
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.address-container {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE and Edge */
+}
+
+
+.address-container h2 {
+  font-size: 20px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.address-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group {
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+  width: 500px;
+}
+
+.form-group label {
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.form-group input, 
+.form-group select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.phone-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.phone-input {
+  display: flex;
+  gap: 10px;
+}
+
+.phone-input select {
+  width: 80px;
+}
+
+.state-city-group {
+  display: flex;
+  gap: 20px;
+}
+
+.state-city-group div {
+  flex: 1;
+}
+
+.state-city-group select,
+.state-city-group input {
+  width: 100%; /* Ensure both select and input fields fill their container */
+}
+
+.add-landmark {
+  font-size: 14px;
+  color: #e6194B;
+  text-decoration: none;
+}
+
+.save-address {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.address-type {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.address-btn {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  background-color: white;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.address-btn.active, .address-btn:hover {
+  background-color: #e6194B;
+  color: white;
+  border-color: #e6194B;
+}
+
+.continue-btn {
+  margin-top: 20px;
+  padding: 12px;
+  background-color: #e6194B;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.continue-btn:hover {
+  background-color: #c01740;
+}
+

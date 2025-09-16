@@ -1,0 +1,53 @@
+.shop-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 10px 16px;
+    margin-bottom: 50px;
+  }
+.shop-container button{
+  font-size: 30px;
+  font-weight: 100;
+  position: fixed;          /* Fixed position on screen */
+  left: 20px;               /* Distance from left */
+  z-index: 1000;            /* Ensure it stays above other content */
+  top: 160px;
+
+}
+  
+  .shop-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 24px;
+    text-align: center;
+  }
+  
+  .shop-grid {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 0px;
+    cursor: pointer;
+  }
+  
+  .back-button:hover {
+    color: #ff3f6c;
+  }
+  
+  
+  @media (min-width: 640px) {
+    .shop-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  
+  @media (min-width: 768px) {
+    .shop-grid {
+      grid-template-columns: repeat(4, 1fr);
+    }
+  }
+  
+  @media (min-width: 1024px) {
+    .shop-grid {
+      grid-template-columns: repeat(5, 1fr);
+    }
+  }
+  

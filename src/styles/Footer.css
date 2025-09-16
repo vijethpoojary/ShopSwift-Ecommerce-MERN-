@@ -1,0 +1,144 @@
+.footer {
+    background-color: #1f2937; 
+    color: white;
+    padding: 32px 16px;
+  }
+  
+  .footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 32px;
+  }
+  
+  @media (min-width: 768px) {
+    .footer-container {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+  
+  .footer-section {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .center {
+    align-items: center;
+  }
+  
+  .footer-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+  }
+  
+  .footer-subtitle {
+    font-size: 1.25rem;
+    font-weight: bold;
+  }
+  
+  .footer-description {
+    margin-top: 16px;
+    line-height: 1.6;
+  }
+  
+  .footer-links {
+    margin-top: 16px;
+    list-style: none;
+    padding: 0;
+  }
+  
+  .footer-links li {
+    margin-bottom: 8px;
+  }
+  
+  .footer-links a {
+    text-decoration: none;
+    color: white;
+  }
+  
+  .footer-links a:hover {
+    text-decoration: underline;
+  }
+  
+  .footer-icons {
+    display: flex;
+    gap: 16px;
+    margin-top: 16px;
+  }
+  
+  .footer-icons a {
+    color: white;
+    font-size: 20px;
+  }
+  
+  .footer-icons a:hover {
+    color: #d1d5db; 
+  }
+  
+  .footer-form {
+    display: flex;
+    align-items: center;
+    margin-top: 24px;
+  }
+  
+  .footer-input {
+    flex: 1;
+    padding: 8px;
+    background-color: #1f2937; 
+    border: 1px solid #4b5563; 
+    color: white;
+    border-radius: 6px 0 0 6px;
+  }
+  
+  .footer-button {
+    background-color: #dc2626; 
+    color: white;
+    padding: 8px 16px;
+    border-radius: 0 6px 6px 0;
+    border: none;
+    cursor: pointer;
+  }
+  
+  .footer-button:hover {
+    background-color: #b91c1c; 
+  }
+  
+  .footer-bottom {
+    margin-top: 32px;
+    border-top: 1px solid #374151; 
+    padding-top: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  
+  @media (min-width: 768px) {
+    .footer-bottom {
+      flex-direction: row;
+      justify-content: space-between;
+    }
+  }
+  
+  .footer-bottom-links {
+    display: flex;
+    gap: 16px;
+    margin-top: 16px;
+  }
+  
+  .footer-bottom-links a {
+    text-decoration: none;
+    color: white;
+  }
+  
+  .footer-bottom-links a:hover {
+    text-decoration: underline;
+  }
+  
+  @media (min-width: 768px) {
+    .footer-bottom-links {
+      margin-top: 0;
+    }
+  }
+  

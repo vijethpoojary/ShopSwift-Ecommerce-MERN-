@@ -1,0 +1,77 @@
+.container {
+    padding: 20px;
+    max-width: 1200px;
+    margin: auto;
+    font-family: Arial, sans-serif;
+  }
+  
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+  
+  .header h1 {
+    font-size: 24px;
+    color: #333;
+  }
+  
+  .add-icon {
+    font-size: 32px;
+    color: #e40046;
+    cursor: pointer;
+  }
+  
+  .product-table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .product-table th,
+  .product-table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+  }
+  
+  .product-table th {
+    background-color: #f8f8f8;
+    font-weight: bold;
+  }
+  
+  .product-table tr:hover {
+    background-color: #f1f1f1;
+  }
+  
+  .product-img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 5px;
+  }
+  
+  .icons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+  }
+  
+  .info-icon {
+    color: green;
+    font-size: 20px;
+    cursor: pointer;
+  }
+  
+  .edit-icon {
+    color: orange;
+    font-size: 20px;
+    cursor: pointer;
+  }
+  
+  .delete-icon {
+    color: red;
+    font-size: 20px;
+    cursor: pointer;
+  }
+  

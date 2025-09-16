@@ -1,0 +1,243 @@
+.navbar {
+  background-color: #E31837;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 16px 0;
+}
+
+.navbar-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo a {
+  font-size: 1.25rem;
+  text-decoration: none;
+  color: white;
+}
+
+.search-container {
+  flex: 1;
+  margin: 0 20px;
+}
+
+.search-form {
+  display: flex;
+  align-items: flex-start;
+  width: 100%;
+  gap: 10px;
+}
+
+.search-wrapper {
+  position: relative;
+  flex: 1;
+}
+
+.search-input {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  outline: none;
+  background-color: white;
+  cursor: text;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.search-icon-container {
+  width: 25%;
+  background-color: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  height: 35px;
+  color: white;
+  gap: 5px;
+  border-radius: 4px;
+}
+
+.search-icon {
+  color: white;
+  font-size: 18px;
+}
+
+.suggestions-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 646px;
+  background-color: white;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  z-index: 1000;
+  max-height: 200px;
+  overflow-y: auto;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  margin-top: 2px;
+  box-sizing: border-box;
+}
+
+.suggestion-item {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.suggestion-item:hover {
+  background-color: #f5f5f5;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  padding: 16px 0;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: white;
+  transition: text-decoration 0.2s ease-in-out;
+}
+
+.nav-link:hover {
+  text-decoration: underline;
+}
+
+.cart-icon {
+  font-size: 1.5rem;
+  color: white;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  margin: 3px;
+  position: relative;
+}
+
+
+
+.cart-badge {
+  position: absolute;
+  top: 0;
+  left: 12px;
+  width: 12px;
+  height: 12px;
+  background-color: red;
+  color: white;
+  font-size: 10px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.auth-button {
+  color: white !important;
+  background: none;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.auth-button:hover {
+  text-decoration: underline;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.snapdeal-logo {
+  width: 50px;
+  height: auto;
+  vertical-align: middle;
+}
+
+.snapdeal {
+  font-size: 20px;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+}
+
+/* USER SECTION */
+.user-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.username {
+  font-weight: bold;
+  margin-right: 4px;
+  color: white;
+}
+
+.user-icon-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.user-icon {
+  font-size: 20px;
+  color: white !important;
+  margin-left: 5px;
+  cursor: pointer;
+}
+
+.user-popup {
+  display: none;
+  position: absolute;
+  top: 30px;
+  right: 0;
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 8px 0;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  z-index: 999;
+  min-width: 140px;
+}
+
+/* Show popup when .show class is applied */
+.user-popup.show {
+  display: block;
+}
+
+.popup-btn {
+  background: none;
+  border: none;
+  color: #333;
+  cursor: pointer;
+  font-size: 14px;
+  text-align: left;
+  width: 100%;
+  padding: 8px 16px;
+}
+
+.popup-btn:hover {
+  background-color: #f0f0f0;
+  width: 107px;
+}
+
+.popup-divider {
+  border: none;
+  height: 1px;
+  background-color: #ddd;
+  margin: 4px 0;
+}
